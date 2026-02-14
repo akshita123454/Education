@@ -1,0 +1,187 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #93c5fd;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #3b82f6, #1e40af);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* ===== BUTTONS ===== */
+.cta,
+button {
+  display: inline-block;
+  padding: 10px 18px;
+  margin-top: 10px;
+  background: white;
+  color: #1e3a8a;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button {
+  background: #1e3a8a;
+  color: white;
+}
+
+.cta:hover,
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* ===== FEATURE CARDS ===== */
+.features {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  vertical-align: top;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* ===== FORMS ===== */
+.form-box,
+.contact-box,
+.form-container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* ===== PROGRESS BARS ===== */
+.progress-bar {
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.progress-fill {
+  height: 20px;
+  background: #3b82f6;
+  text-align: right;
+  padding-right: 8px;
+  color: white;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+/* ===== ADMIN CARDS ===== */
+.admin-card {
+  background: white;
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .card,
+  .admin-card {
+    width: 90%;
+  }
+
+  nav {
+    display: none;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Tutor</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .chat-box {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .messages {
+      height: 300px;
+      overflow-y: auto;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    input {
+      width: 75%;
+      padding: 10px;
+    }
+
+    button {
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AI Tutor 🤖</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="courses.html">Courses</a>
+    <a href="ai-tutor.html">AI Tutor</a>
+    <a href="progress.html">Progress</a>
+  </nav>
+</header>
+
+<div class="chat-box">
+
+  <div id="messages" class="messages"></div>
+
+  <input id="userInput" placeholder="Ask your doubt...">
+  <button onclick="sendMessage()">Send</button>
+
+</div>
+
+<script>
+function sendMessage() {
+  const input = document.getElementById("userInput");
+  const messages = document.getElementById("messages");
+
+  const userText = input.value;
+
+  if (userText.trim() === "") return;
+
+  messages.innerHTML += "<p><b>You:</b> " + userText + "</p>";
+
+  // Fake AI response
+  messages.innerHTML += "<p><b>AI Tutor:</b> I'm here to help! Explanation coming soon.</p>";
+
+  input.value = "";
+  messages.scrollTop = messages.scrollHeight;
+}
+</script>
+
+</body>
+</html>

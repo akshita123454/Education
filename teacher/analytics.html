@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Analytics</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .analytics-container {
+      max-width: 800px;
+      margin: 40px auto;
+    }
+
+    .stat-box {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .progress-bar {
+      background: #ddd;
+      border-radius: 20px;
+      margin-top: 10px;
+    }
+
+    .progress-fill {
+      height: 20px;
+      border-radius: 20px;
+      background: #3b82f6;
+      color: white;
+      text-align: right;
+      padding-right: 5px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Student Analytics 📊</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="create-course.html">Create Course</a>
+    <a href="analytics.html">Analytics</a>
+  </nav>
+</header>
+
+<div class="analytics-container">
+
+  <div class="stat-box">
+    <h3>Total Students</h3>
+    <p>120 Enrolled</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>Average Completion</h3>
+    <div class="progress-bar">
+      <div class="progress-fill" style="width: 65%;">65%</div>
+    </div>
+  </div>
+
+  <div class="stat-box">
+    <h3>Top Performing Course</h3>
+    <p>Introduction to Programming</p>
+  </div>
+
+  <div class="stat-box">
+    <h3>At-Risk Students</h3>
+    <p>8 students need attention</p>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Course</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .form-container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    button {
+      padding: 12px 20px;
+      background: #1e3a8a;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Create Course 📚</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="create-course.html">Create Course</a>
+    <a href="analytics.html">Analytics</a>
+  </nav>
+</header>
+
+<div class="form-container">
+
+  <h2>New Course Details</h2>
+
+  <input type="text" id="title" placeholder="Course Title">
+
+  <textarea id="description" rows="5"
+    placeholder="Course Description"></textarea>
+
+  <input type="text" id="duration"
+    placeholder="Course Duration (e.g., 6 weeks)">
+
+  <button onclick="createCourse()">Create Course</button>
+
+</div>
+
+<script>
+function createCourse() {
+  const title = document.getElementById("title").value;
+
+  if (title === "") {
+    alert("Please enter course title");
+    return;
+  }
+
+  alert("Course created successfully!");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .admin-container {
+      max-width: 1000px;
+      margin: 40px auto;
+    }
+
+    .admin-card {
+      background: white;
+      padding: 25px;
+      margin: 15px;
+      display: inline-block;
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      vertical-align: top;
+    }
+
+    .admin-card h3 {
+      margin-top: 0;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #1e3a8a;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>LearnSphere — Admin 👑</h1>
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>System Control Center</h2>
+  <p>Manage users, courses, and platform analytics.</p>
+</section>
+
+<div class="admin-container">
+
+  <div class="admin-card">
+    <h3>👥 User Management</h3>
+    <p>Total Users: 450</p>
+    <p>Students: 380</p>
+    <p>Teachers: 70</p>
+    <button onclick="manageUsers()">Manage</button>
+  </div>
+
+  <div class="admin-card">
+    <h3>📚 Course Management</h3>
+    <p>Total Courses: 52</p>
+    <button onclick="manageCourses()">View Courses</button>
+  </div>
+
+  <div class="admin-card">
+    <h3>📊 Platform Analytics</h3>
+    <p>Active Users Today: 120</p>
+    <p>Avg Engagement: High</p>
+    <button onclick="viewAnalytics()">Open</button>
+  </div>
+
+  <div class="admin-card">
+    <h3>🚨 Reports & Issues</h3>
+    <p>Pending Reports: 5</p>
+    <button onclick="viewReports()">Review</button>
+  </div>
+
+  <div class="admin-card">
+    <h3>📢 Announcements</h3>
+    <p>Send updates to all users</p>
+    <button onclick="sendAnnouncement()">Send</button>
+  </div>
+
+  <div class="admin-card">
+    <h3>⚙️ System Settings</h3>
+    <p>Configure platform options</p>
+    <button onclick="openSettings()">Configure</button>
+  </div>
+
+</div>
+
+<script>
+
+function manageUsers() {
+  alert("User management panel coming soon!");
+}
+
+function manageCourses() {
+  alert("Course management panel coming soon!");
+}
+
+function viewAnalytics() {
+  alert("Detailed analytics coming soon!");
+}
+
+function viewReports() {
+  alert("Reports review page coming soon!");
+}
+
+function sendAnnouncement() {
+  alert("Announcement sent!");
+}
+
+function openSettings() {
+  alert("System settings page coming soon!");
+}
+
+</script>
+
+</body>
+</html>

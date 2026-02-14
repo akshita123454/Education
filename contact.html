@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .contact-box {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    button {
+      padding: 12px 20px;
+      background: #1e3a8a;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Contact Us</h1>
+</header>
+
+<div class="contact-box">
+
+  <h2>Get in Touch 📩</h2>
+
+  <input type="text" placeholder="Your Name">
+
+  <input type="email" placeholder="Email">
+
+  <textarea rows="5" placeholder="Message"></textarea>
+
+  <button onclick="sendMessage()">Send Message</button>
+
+</div>
+
+<script>
+function sendMessage() {
+  alert("Message sent successfully!");
+}
+</script>
+
+</body>
+</html>
